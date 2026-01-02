@@ -1,0 +1,73 @@
+body {
+  font-family: Arial;
+  background-color: #fff;
+  color: #333;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-self: flex-end;
+  padding: 10px;
+}
+.products {
+  display: flex;
+  gap: 20px;
+}
+
+.product {
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 200px;
+}
+
+img {
+  width: 70%;
+}
+
+.h1 {
+  color: #111;
+}
+
+.p {
+  color: #333;
+}
+.dark-mode {
+  background-color: #111;
+  color: #eee;
+}
+
+:root {
+  --bg-color: white;
+  --text-color: black;
+}
+
+body.dark-theme {
+  --bg-color: #121212;
+  --text-color: white;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  -o-transition: 0.3s;
+}
+
+.sidebar {
+  position: absolute; /* or fixed */
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
